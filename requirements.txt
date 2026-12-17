@@ -1,0 +1,9 @@
+numpy
+scipy
+scikit-learn
+tensorflow
+mediapipe
+opencv-python
+onnx
+tf2onnx
+matplotlib
