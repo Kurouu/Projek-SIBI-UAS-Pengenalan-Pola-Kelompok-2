@@ -9,7 +9,7 @@ Repositori proyek akhir mata kuliah **Pengenalan Pola** — **Kelompok 2**, Depa
 * **Naufalista Gemilang** (09011282429104)
 * **Muhammad Raihan Arsyad** (09011282429112)
 
-**Dosen Pengampu:** Huda Ubaya
+**Dosen Pengampu:** Huda Ubaya, S.T., M.T.
 
 ---
 
